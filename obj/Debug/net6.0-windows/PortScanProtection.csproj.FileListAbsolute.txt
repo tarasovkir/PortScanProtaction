@@ -1,0 +1,208 @@
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.exe
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.deps.json
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.runtimeconfig.json
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.pdb
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Hosting.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Console.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Debug.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PacketDotNet.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Extensions.Hosting.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Extensions.Logging.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Sinks.Console.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Sinks.File.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\SharpPcap.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\System.Management.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.csproj.AssemblyReference.cache
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.GeneratedMSBuildEditorConfig.editorconfig
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.AssemblyInfoInputs.cache
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.AssemblyInfo.cs
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.csproj.CoreCompileInputs.cache
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScan.DD024B21.Up2Date
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\refint\PortScanProtection.dll
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.pdb
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.genruntimeconfig.cache
+C:\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\ref\PortScanProtection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.exe
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.deps.json
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.runtimeconfig.json
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.pdb
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Hosting.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Console.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Debug.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\PacketDotNet.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Extensions.Hosting.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Extensions.Logging.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Sinks.Console.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Sinks.File.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\SharpPcap.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\System.Management.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.csproj.AssemblyReference.cache
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.GeneratedMSBuildEditorConfig.editorconfig
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.AssemblyInfoInputs.cache
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.AssemblyInfo.cs
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.csproj.CoreCompileInputs.cache
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScan.DD024B21.Up2Date
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\refint\PortScanProtection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.pdb
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.genruntimeconfig.cache
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos\PortScanProtection\obj\Debug\net6.0-windows\ref\PortScanProtection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.exe
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.deps.json
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.runtimeconfig.json
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.pdb
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Hosting.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Console.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Debug.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PacketDotNet.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Extensions.Hosting.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Extensions.Logging.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Sinks.Console.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Sinks.File.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\SharpPcap.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\System.Management.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.csproj.AssemblyReference.cache
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.GeneratedMSBuildEditorConfig.editorconfig
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.AssemblyInfoInputs.cache
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.AssemblyInfo.cs
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.csproj.CoreCompileInputs.cache
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScan.DD024B21.Up2Date
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\refint\PortScanProtection.dll
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.pdb
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.genruntimeconfig.cache
+F:\DontDelete\ТУСУР\4 курс 2\ПАСЗИ\курсач\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\ref\PortScanProtection.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.exe
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.deps.json
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.runtimeconfig.json
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PortScanProtection.pdb
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Hosting.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Console.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Debug.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\PacketDotNet.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Extensions.Hosting.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Extensions.Logging.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Sinks.Console.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\Serilog.Sinks.File.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\SharpPcap.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\System.Management.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Management.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.csproj.AssemblyReference.cache
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.GeneratedMSBuildEditorConfig.editorconfig
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.AssemblyInfoInputs.cache
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.AssemblyInfo.cs
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.csproj.CoreCompileInputs.cache
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScan.DD024B21.Up2Date
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\refint\PortScanProtection.dll
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.pdb
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\PortScanProtection.genruntimeconfig.cache
+G:\repos\TUSUR_repos\Kursach\repos — V1\PortScanProtection\obj\Debug\net6.0-windows\ref\PortScanProtection.dll
